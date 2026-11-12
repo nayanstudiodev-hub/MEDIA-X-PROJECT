@@ -1,0 +1,6 @@
+{
+  "name": "MEDIA X - Audio & Video Converter Platform",
+  "description": "Premium futuristic audio and video converter platform with SaaS dashboard controls, direct media stream conversion, and studio-grade encoding.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
